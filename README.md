@@ -44,3 +44,58 @@ node set1/n3-file-manager/index.js list
 [View N3 folder](set1/n3-file-manager)
 
 ![N3 Output](set1/n3-file-manager/screenshots/n3_list.png)
+
+
+## Set 2 Activities
+
+### N4 - Basic HTTP Server
+
+A basic Node.js HTTP server with Home, About, Contact,
+and 404 pages.
+
+Run:
+`node set2/n4-server/index.js`
+
+URL: http://localhost:8000
+
+[View N4 Folder](set2/n4-server)
+
+[Home](set2/n4-server/screenshots/n4_home.png) |
+[About](set2/n4-server/screenshots/n4_about.png) |
+[Contact](set2/n4-server/screenshots/n4_contact.png) |
+[404 Page](set2/n4-server/screenshots/n4_404.png)
+
+### N5 - REST-style API
+
+A student REST API supporting CRUD operations using
+an in-memory array and JSON responses.
+
+Run:
+`node set2/n5-api/index.js`
+
+URL: http://localhost:8001/api/students
+
+[View N5 Folder](set2/n5-api) |
+[API Documentation](set2/n5-api/README.md)
+
+### N6 - Middleware and API Testing
+
+An extended version of N5 with logger middleware,
+JSON middleware, and Postman API testing.
+
+Run:
+`node set2/n6-middleware/index.js`
+
+URL: http://localhost:8002/api/students
+
+[View N6 Folder](set2/n6-middleware)
+
+[GET All](set2/n6-middleware/screenshots/n6_get_all.png) |
+[GET by ID](set2/n6-middleware/screenshots/n6_get_by_id.png) |
+[POST](set2/n6-middleware/screenshots/n6_post.png) |
+[PUT](set2/n6-middleware/screenshots/n6_put.png) |
+[DELETE](set2/n6-middleware/screenshots/n6_delete.png) |
+[Headers](set2/n6-middleware/screenshots/n6_headers.png) |
+[Logger](set2/n6-middleware/screenshots/n6_logger.png)
+
+[Written Explanation](set2/n6-middleware/N6_answers.docx)
