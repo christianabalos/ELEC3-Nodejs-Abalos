@@ -59,6 +59,7 @@ Run:
 URL: http://localhost:8000
 
 [View N4 Folder](set2/n4-server)
+![N4 Output](set2/n4-server/screenshots/n4_home.png)
 
 [Home](set2/n4-server/screenshots/n4_home.png) |
 [About](set2/n4-server/screenshots/n4_about.png) |
@@ -77,6 +78,7 @@ URL: http://localhost:8001/api/students
 
 [View N5 Folder](set2/n5-api) |
 [API Documentation](set2/n5-api/README.md)
+![N5 Output](set2/n5-api/screenshots/n5_headers.png)
 
 ### N6 - Middleware and API Testing
 
@@ -89,6 +91,7 @@ Run:
 URL: http://localhost:8002/api/students
 
 [View N6 Folder](set2/n6-middleware)
+![N6 Output](set2/n6-middleware/screenshots/n6_logger.png)
 
 [GET All](set2/n6-middleware/screenshots/n6_get_all.png) |
 [GET by ID](set2/n6-middleware/screenshots/n6_get_by_id.png) |
